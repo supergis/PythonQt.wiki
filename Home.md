@@ -11,3 +11,5 @@ public:
 ```
 Using QT Creator 5.4 on Yosemite 10.10, compile/run examples success!
 But, cmake still problems.
+
+Please reference: http://my.oschina.net/u/2306127/blog/371605
